@@ -3,8 +3,8 @@ export const publications = [
     title: "MOSFET fabrication",
     venue: "DTU Orbit",
     year: "2026",
-    type: "Dataset",
-    group: "Fabrication",
+    type: "Fabrication",
+    group: "Dataset",
     authors: "Jeppe Hinrichs",
     summary:
       "MOSFET fabrication process dataset including device parameters, layout geometries, and electrical measurement results for advanced technology nodes.",
@@ -17,8 +17,8 @@ export const publications = [
     title: "MOSCAP characterization",
     venue: "DTU Orbit",
     year: "2025",
-    type: "Dataset",
-    group: "Fabrication",
+    type: "Fabrication",
+    group: "Dataset",
     authors: "Jeppe Hinrichs",
     summary:
       "MOSCAP characterization dataset for embedded systems research, including voltage-transfer characteristics and capacitance-voltage profiles.",
@@ -32,7 +32,7 @@ export const publications = [
     venue: "Korea Advanced Institute of Science and Technology",
     year: "2023",
     type: "Master Thesis",
-    group: "Biomedical Imaging",
+    group: "Project Report",
     authors: "Jeppe Hinrichs",
     summary:
       "Design, implementation, and analysis of a pulsed-wave ultrasound blood velocity estimator utilizing a Xilinx Zynq 7000 SoC, custom analogue front-end, and quadrature demodulation.",
@@ -46,7 +46,7 @@ export const publications = [
     venue: "Technical University of Denmark",
     year: "2021",
     type: "Bachelor Thesis",
-    group: "Class-D Amplifier Control",
+    group: "Project Report",
     authors: "Jeppe Hinrichs",
     summary:
       "Designed and built a Class-D audio amplifier to analyze output filter parasitic elements and resulting feedback-loop aliasing, optimizing the control loop integrator to compensate for high-frequency distortion.",

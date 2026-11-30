@@ -24,7 +24,7 @@ export const education = [
     period: "2020",
     title: "Research Student (Academic Exchange)",
     place: "Institute of Science Tokyo",
-    href: "https://www.isct.ac.jp/en",
+    href: "https://www.isct.ac.jp/",
     detail: ""
   },
   {

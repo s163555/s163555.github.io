@@ -1,5 +1,5 @@
 export const services = [
-  {
+/*  {
     category: "Conference Reviewer",
     items: [
       { label: "NeurIPS 2025, 2026", href: "https://neurips.cc/" },
@@ -16,9 +16,9 @@ export const services = [
       { label: "TOCHI", href: "https://tochi.acm.org/" },
       { label: "JOSS", href: "https://joss.theoj.org/" }
     ]
-  },
+  },*/
   {
-    category: "Program Committee",
-    items: ["Open Science Workshop 2026", "Academic Software Summit 2025"]
+    category: "Board Member",
+    items: ["IDA-E", "Nationwide community for electrotechnical professionals."]
   }
 ];

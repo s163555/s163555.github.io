@@ -1,7 +1,7 @@
 export const education = [
   {
     period: "2026 - 2029",
-    title: "PhD in Embedded Systems Engineering",
+    title: "Ph.D. in Embedded Systems Engineering",
     place: "Technical University of Denmark",
     href: "https://dtu.dk/",
     detail: ""
@@ -15,14 +15,14 @@ export const education = [
   },
   {
     period: "2021 - 2023",
-    title: "M.Sc.Eng in Electrical Engineering",
+    title: "M.Sc.Eng. in Electrical Engineering",
     place: "Technical University of Denmark",
     href: "https://dtu.dk/",
     detail: ""
   },
   {
     period: "2018 - 2020",
-    title: "B.Eng, Electrical Engineering",
+    title: "B.Eng., Electrical Engineering",
     place: "Technical University of Denmark",
     href: "https://dtu.dk/",
     detail: ""

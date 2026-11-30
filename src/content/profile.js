@@ -14,14 +14,12 @@ export const profile = {
       "I am ",
       { text: "Jeppe Hinrichs", strong: true },
       ", a PhD Fellow at ",
-      { text: "Technical University of Denmark", href: "https://dtu.dk/" },
+      { text: "Section for Embedded Systems Engineering", href: "https://www.compute.dtu.dk/sections/emsys" },
       ". The section focuses on engineering safe, real-time embedded systems through hardware/software codesign for complex applications ranging from autonomous vehicles to space and biotech."
     ],
     "My research spans open-source hardware generation, embedded systems, research infrastructure, and EDA tooling.",
     [
-      "I am always interested in research collaboration, student mentoring, and open-source academic infrastructure. Contact: ",
-      { text: "jephin@dtu.dk", href: "mailto:jephin@dtu.dk" },
-      "."
+      "I am always interested in research collaboration, student mentoring, and open-source academic infrastructure."
     ]
   ],
   links: [

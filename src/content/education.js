@@ -21,6 +21,13 @@ export const education = [
     detail: ""
   },
   {
+    period: "2020",
+    title: "Research Student (Academic Exchange)",
+    place: "Institute of Science Tokyo",
+    href: "https://www.isct.ac.jp/en",
+    detail: ""
+  },
+  {
     period: "2018 - 2020",
     title: "B.Eng., Electrical Engineering",
     place: "Technical University of Denmark",

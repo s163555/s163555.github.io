@@ -50,9 +50,9 @@ export const publications = [
     authors: "Jeppe Hinrichs",
     summary:
       "Designed and built a Class-D audio amplifier to analyze output filter parasitic elements and resulting feedback-loop aliasing, optimizing the control loop integrator to compensate for high-frequency distortion.",
-    tags: ["ultrasound", "fpga", "xilinx zynq", "signal processing", "embedded systems"],
+    tags: ["class-d amplifier", "control loops", "output filters", "signal integrity", "power electronics"],
     links: [
-      { label: "Thesis", href: "https://koasas.kaist.ac.kr/handle/10203/320683" }
+      { label: "Thesis", href: "https://findit.dtu.dk/catalog/60339f60d9001d01650f4d6f" }
     ]
   },
 ];

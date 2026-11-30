@@ -7,7 +7,7 @@ export const profile = {
   location: "Kongens Lyngby, Denmark",
   email: "jephin@dtu.dk",
   avatar: "",
-  focus: ["Machine Learning", "Human-Computer Interaction", "Data Systems", "Digital Scholarship"],
+  focus: ["Open-Source Hardware", "Embedded Systems", "Research Infrastructure", "Digital Scholarship"],
   highlightNames: ["Jeppe Hinrichs"],
   about: [
     [
@@ -17,7 +17,7 @@ export const profile = {
       { text: "Technical University of Denmark", href: "https://dtu.dk/" },
       ". My group builds reliable, human-centered computational systems."
     ],
-    "My research spans learning algorithms, interactive tools, data infrastructure, and responsible deployment in real-world settings.",
+    "My research spans open-source hardware generation, embedded systems, research infrastructure, and responsible deployment in real-world settings.",
     [
       "I am always interested in research collaboration, student mentoring, and open-source academic infrastructure. Contact: ",
       { text: "researcher@example.edu", href: "mailto:researcher@example.edu" },
@@ -26,10 +26,10 @@ export const profile = {
   ],
   links: [
     { label: "Email", href: "mailto:jephin@dtu.dk", icon: "Email" },
-    { label: "Google Scholar", href: "https://scholar.google.com/", icon: "Scholar" },
-    { label: "ORCID", href: "https://orcid.org/", icon: "ORCID" },
-    { label: "DBLP", href: "https://dblp.org/", icon: "DBLP" },
-    { label: "GitHub", href: "https://github.com/", icon: "GitHub" },
-    { label: "LinkedIn", href: "https://www.linkedin.com/", icon: "LinkedIn" }
+    { label: "Google Scholar", href: "https://scholar.google.com/citations?user=A4ghqtcAAAAJ", icon: "Scholar" },
+    { label: "ORCID", href: "https://orcid.org/0009-0000-7637-2175", icon: "ORCID" },
+//    { label: "DBLP", href: "https://dblp.org/", icon: "DBLP" },
+    { label: "GitHub", href: "https://github.com/s163555", icon: "GitHub" },
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/jeppe-h-1710a6a6", icon: "LinkedIn" }
   ]
 };

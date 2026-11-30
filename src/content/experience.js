@@ -1,18 +1,9 @@
 export const experience = [
   {
-    period: "2024 - Now",
-    title: "Assistant Professor",
-    place: "Example University",
-    href: "https://example.com/",
-    detail: "Leading a research group on trustworthy, interactive, and open computational systems.",
-    type: "Academic"
-  },
-  {
-    period: "2022 - 2023",
-    title: "Research Intern",
-    place: "Example Research Lab",
-    href: "https://example.com/",
-    detail: "Worked on tool-supported evaluation and dataset governance.",
-    type: "Research"
+    period: "2026 - Now",
+    title: "PhD Fellow",
+    place: "DTU Compute, Technical University of Denmark",
+    href: "https://dtu.dk/",
+    detail: "Research on open-source hardware generation for embedded systems engineering."
   }
 ];

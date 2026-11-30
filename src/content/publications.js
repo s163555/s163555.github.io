@@ -92,5 +92,35 @@ export const publications = [
       { label: "DOI", href: "https://doi.org/10.0000/example" },
       { label: "Code", href: "https://github.com/example/review-workflows", stars: 42 }
     ]
+  },
+  {
+    title: "Open-Source Hardware Generation for Embedded Systems",
+    venue: "Embedded Systems Conference",
+    year: "2024",
+    type: "Conference",
+    group: "Open-Source Hardware",
+    authors: "Jeppe Hinrichs, Collaborator I",
+    summary:
+      "A framework for generating and verifying open-source hardware designs for embedded systems, including validation prototyping and reproducibility flows.",
+    tags: ["open-source hardware", "embedded systems", "verification"],
+    links: [
+      { label: "Paper", href: "https://example.com/hardware-paper" },
+      { label: "Code", href: "https://github.com/example/open-hardware" }
+    ]
+  },
+  {
+    title: "Provenance-Aware Workflows for Embedded System Benchmarks",
+    venue: "DATE 2024",
+    year: "2024",
+    type: "Conference",
+    group: "Data Systems",
+    authors: "Jeppe Hinrichs, Collaborator J, Collaborator K",
+    summary:
+      "Provenance tracking and versioned benchmark suites for reproducible embedded system evaluation.",
+    tags: ["provenance", "benchmarks", "embedded systems"],
+    links: [
+      { label: "Paper", href: "https://example.com/date-paper" },
+      { label: "Dataset", href: "https://example.com/benchmarks" }
+    ]
   }
 ];

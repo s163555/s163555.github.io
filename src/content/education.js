@@ -1,16 +1,30 @@
 export const education = [
   {
-    period: "2019 - 2024",
-    title: "PhD, Computer Science",
-    place: "Example University",
-    href: "https://example.com/",
-    detail: "Dissertation on reliable computational systems for research workflows."
+    period: "2026 - 2029",
+    title: "PhD, Computer Engineering",
+    place: "Technical University of Denmark",
+    href: "https://dtu.dk/",
+    detail: "Open-source hardware generation."
   },
   {
-    period: "2015 - 2019",
-    title: "BSc, Computer Science",
-    place: "Example College",
-    href: "https://example.com/",
-    detail: "Undergraduate research in machine learning, visualization, and software systems."
+    period: "2021 - 2023",
+    title: "MS, Electrical Engineering",
+    place: "Korea Advanced Institute of Science and Technology",
+    href: "https://kaist.ac.kr/",
+    detail: "Biomedical microsystems research."
+  },
+  {
+  period: "2021 - 2023",
+  title: "M.Sc.Eng, Electrical Engineering",
+  place: "Technical University of Denmark",
+  href: "https://dtu.dk/",
+  detail: "Embedded systems."
+  },
+  {
+    period: "2018 - 2020",
+    title: "B.Eng, Electrical Engineering",
+    place: "Technical University of Denmark",
+    href: "https://dtu.dk/",
+    detail: "Mostly electronics focused."
   }
 ];

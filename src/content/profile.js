@@ -1,20 +1,20 @@
 export const profile = {
-  name: "Researcher Name",
+  name: "Jeppe Hinrichs",
   nativeName: "",
-  role: "Assistant Professor",
-  organization: "Example University",
-  organizationUrl: "https://example.com/",
-  location: "City, Country",
-  email: "researcher@example.edu",
+  role: "PhD Fellow",
+  organization: "Technical University of Denmark",
+  organizationUrl: "https://dtu.dk/",
+  location: "Kongens Lyngby, Denmark",
+  email: "jephin@dtu.dk",
   avatar: "",
   focus: ["Machine Learning", "Human-Computer Interaction", "Data Systems", "Digital Scholarship"],
-  highlightNames: ["Researcher Name"],
+  highlightNames: ["Jeppe Hinrichs"],
   about: [
     [
       "I am ",
-      { text: "Researcher Name", strong: true },
-      ", an Assistant Professor at ",
-      { text: "Example University", href: "https://example.com/" },
+      { text: "Jeppe Hinrichs", strong: true },
+      ", a PhD Fellow at ",
+      { text: "Technical University of Denmark", href: "https://dtu.dk/" },
       ". My group builds reliable, human-centered computational systems."
     ],
     "My research spans learning algorithms, interactive tools, data infrastructure, and responsible deployment in real-world settings.",
@@ -25,7 +25,7 @@ export const profile = {
     ]
   ],
   links: [
-    { label: "Email", href: "mailto:researcher@example.edu", icon: "Email" },
+    { label: "Email", href: "mailto:jephin@dtu.dk", icon: "Email" },
     { label: "Google Scholar", href: "https://scholar.google.com/", icon: "Scholar" },
     { label: "ORCID", href: "https://orcid.org/", icon: "ORCID" },
     { label: "DBLP", href: "https://dblp.org/", icon: "DBLP" },

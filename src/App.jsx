@@ -13,7 +13,7 @@ import {
   sections,
   siteMeta,
   talks,
-  teaching
+//  teaching
 } from "./content/index.js";
 import {
   fallbackTitleIcon,
@@ -77,7 +77,7 @@ function App() {
       />
     )),
     projects: <ProjectList items={projects} githubStats={githubStats} />,
-    teaching: <Timeline items={teaching} />,
+    //teaching: <Timeline items={teaching} />,
     talks: <Timeline items={talks} />,
     education: <Timeline items={education} />,
     experience: <Timeline items={experience} />,

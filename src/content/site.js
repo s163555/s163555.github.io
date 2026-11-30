@@ -1,10 +1,10 @@
 export const siteMeta = {
-  brand: "Athena Personal Academic Page",
+  brand: "Jeppe Hinrichs Academic Page",
   title: "Jeppe Hinrichs Academic Page",
   description:
-    "Athena Personal Academic Page is a configurable academic website framework for researchers.",
+    "My personal page focused on academic works and scientific contributions.",
   socialDescription:
-    "A configurable personal academic page framework for publications, projects, teaching, talks, service, and research metrics.",
+    "A personal academic page framework for publications, projects, teaching, talks, service, and research metrics.",
   // Leave empty for automatic GitHub Pages URLs; set once for a custom domain.
   url: "",
   image: "images/athena-og.png",
@@ -21,13 +21,13 @@ export const sections = [
     nav: "Publications",
     note: "Use * in author strings for equal contribution."
   },
-  { id: "teaching", title: "Teaching", nav: "Teaching" },
-  { id: "talks", title: "Talks", nav: "Talks" },
+//  { id: "teaching", title: "Teaching", nav: "Teaching" },
+//  { id: "talks", title: "Talks", nav: "Talks" },
   { id: "education", title: "Education", nav: "Education" },
   { id: "experience", title: "Experience", nav: "Experience" },
   { id: "awards", title: "Awards", nav: "Awards" },
   { id: "service", title: "Academic Service", nav: "Service" },
-  { id: "projects", title: "Projects", nav: "Projects" }
+//  { id: "projects", title: "Projects", nav: "Projects" }
 ];
 
 export const publicationGroups = [

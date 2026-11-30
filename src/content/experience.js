@@ -23,15 +23,15 @@ export const experience = [
   {
     period: "2021 - 2023",
     title: "Research Assistant",
-    place: "Korea Advanced Institute of Science and Technology (KAIST)",
+    place: "Korea Advanced Institute of Science and Technology",
     href: "https://kaist.ac.kr/",
-    detail: "Researched Capacitive Micromachined Ultrasound Transducers (CMUT) within the Brain/Biomedical Microsystems Laboratory. Designed FPGA-based control systems for biomedical ultrasound platforms. Developed and tested prototypes with multidisciplinary team."
+    detail: "Researched Capacitive Micromachined Ultrasound Transducers (CMUT) within the Brain/Biomedical Microsystems Laboratory. Designed novel control systems for biomedical ultrasound platforms."
   },
   {
     period: "2019 - 2021",
     title: "Teaching Assistant",
-    place: "DTU Compute, Technical University of Denmark",
-    href: "https://dtu.dk/",
+    place: "DTU Space, Technical University of Denmark",
+    href: "https://www.space.dtu.dk/",
     detail: "Assisted in teaching 'Electrotechnics' course covering analogue and digital electronics. Troubleshot laboratory experiments to enhance student engagement. Collaborated with faculty to develop instructional materials and improve course effectiveness."
   },
   {

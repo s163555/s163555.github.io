@@ -17,8 +17,8 @@ export const publications = [
     title: "MOSCAP characterization",
     venue: "DTU Orbit",
     year: "2025",
-    type: "Data",
-    group: "Dataset",
+    type: "Dataset",
+    group: "Data Systems",
     authors: "Jeppe Hinrichs",
     summary:
       "MOSCAP characterization dataset for embedded systems research, including voltage-transfer characteristics and capacitance-voltage profiles.",

@@ -1,6 +1,6 @@
 export const awards = [
-  "Best Paper Honorable Mention, 2026",
-  "Early Career Research Award, 2025",
-  "Outstanding Dissertation Award, 2024",
-  "Open-Source Research Software Award, 2023"
+  "Certificate in Intro to Battery Management Systems from University of Colorado Boulder",
+  "Scholarship Award from Siemens Foundation for research project funding at Korea Advanced Institute of Science and Technology, 2023",
+  "Scholarship Award from Sasakawa Foundation for research project funding at Tokyo Institute of Technology, 2020",
+  //"Open-Source Research Software Award, 2023"
 ];

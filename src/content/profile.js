@@ -15,7 +15,7 @@ export const profile = {
       { text: "Jeppe Hinrichs", strong: true },
       ", a PhD Fellow at ",
       { text: "Section for Embedded Systems Engineering", href: "https://www.compute.dtu.dk/sections/emsys" },
-      ". The section focuses on engineering real-time embedded systems through hardware/software codesign for complex applications ranging from autonomous vehicles to space and biotech."
+      ", which is part of DTU Compute at Technical University of Denmark. The section focuses on engineering real-time embedded systems through hardware/software codesign for complex applications ranging from autonomous vehicles to space and biotech."
     ],
     "My research spans open-source hardware generation, embedded systems, research infrastructure, and EDA tooling.",
     [

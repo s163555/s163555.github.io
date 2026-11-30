@@ -7,7 +7,7 @@ export const profile = {
   location: "Kongens Lyngby, Denmark",
   email: "jephin@dtu.dk",
   avatar: "",
-  focus: ["Open-Source Hardware", "Embedded Systems", "Research Infrastructure", "Digital Scholarship"],
+  focus: ["Hardware Generators", "Open Toolchain", "Modular EDA Infrastructure", "Design Flows"],
   highlightNames: ["Jeppe Hinrichs"],
   about: [
     [

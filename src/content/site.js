@@ -1,6 +1,6 @@
 export const siteMeta = {
   brand: "Athena Personal Academic Page",
-  title: "Athena Personal Academic Page",
+  title: "Jeppe Hinrichs Academic Page",
   description:
     "Athena Personal Academic Page is a configurable academic website framework for researchers.",
   socialDescription:
@@ -8,7 +8,7 @@ export const siteMeta = {
   // Leave empty for automatic GitHub Pages URLs; set once for a custom domain.
   url: "",
   image: "images/athena-og.png",
-  repositoryUrl: "https://github.com/AaronZ345/Athena-personal-academic-page"
+  repositoryUrl: "https://github.com/s163555/s163555.github.io"
 };
 
 export const sections = [
@@ -31,9 +31,9 @@ export const sections = [
 ];
 
 export const publicationGroups = [
-  "Machine Learning",
-  "Human-Computer Interaction",
-  "Data Systems",
-  "Digital Humanities",
+  "Journal Article",
+  "Conference Paper",
+  "Project Report",
+  "Dataset",
   "Other"
 ];

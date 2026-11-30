@@ -33,5 +33,12 @@ export const education = [
     place: "Technical University of Denmark",
     href: "https://dtu.dk/",
     detail: ""
+  },
+  {
+    period: "2013 - 2015",
+    title: "Associate (AP) in Electronics Technology",
+    place: "Business Academy Aarhus",
+    href: "https://eaaa.dk/",
+    detail: ""
   }
 ];

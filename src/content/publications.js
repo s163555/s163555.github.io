@@ -4,7 +4,7 @@ export const publications = [
     venue: "DTU Orbit",
     year: "2026",
     type: "Dataset",
-    group: "Data Systems",
+    group: "Fabrication",
     authors: "Jeppe Hinrichs",
     summary:
       "MOSFET fabrication process dataset including device parameters, layout geometries, and electrical measurement results for advanced technology nodes.",
@@ -18,7 +18,7 @@ export const publications = [
     venue: "DTU Orbit",
     year: "2025",
     type: "Dataset",
-    group: "Data Systems",
+    group: "Fabrication",
     authors: "Jeppe Hinrichs",
     summary:
       "MOSCAP characterization dataset for embedded systems research, including voltage-transfer characteristics and capacitance-voltage profiles.",
@@ -32,10 +32,24 @@ export const publications = [
     venue: "Korea Advanced Institute of Science and Technology",
     year: "2023",
     type: "Master Thesis",
-    group: "Project Report",
+    group: "Biomedical Imaging",
     authors: "Jeppe Hinrichs",
     summary:
       "Design, implementation, and analysis of a pulsed-wave ultrasound blood velocity estimator utilizing a Xilinx Zynq 7000 SoC, custom analogue front-end, and quadrature demodulation.",
+    tags: ["ultrasound", "fpga", "xilinx zynq", "signal processing", "embedded systems"],
+    links: [
+      { label: "Thesis", href: "https://koasas.kaist.ac.kr/handle/10203/320683" }
+    ]
+  },
+  {
+    title: "Influence of the output filters parasitic elements on the control loop in a switch-mode audio amplifier",
+    venue: "Technical University of Denmark",
+    year: "2021",
+    type: "Bachelor Thesis",
+    group: "Class-D Amplifier Control",
+    authors: "Jeppe Hinrichs",
+    summary:
+      "Designed and built a Class-D audio amplifier to analyze output filter parasitic elements and resulting feedback-loop aliasing, optimizing the control loop integrator to compensate for high-frequency distortion.",
     tags: ["ultrasound", "fpga", "xilinx zynq", "signal processing", "embedded systems"],
     links: [
       { label: "Thesis", href: "https://koasas.kaist.ac.kr/handle/10203/320683" }

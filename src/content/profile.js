@@ -17,7 +17,7 @@ export const profile = {
       { text: "Technical University of Denmark", href: "https://dtu.dk/" },
       ". The section focuses on engineering safe, real-time embedded systems through hardware/software codesign for complex applications ranging from autonomous vehicles to space and biotech."
     ],
-    "My research spans open-source hardware generation, embedded systems, research infrastructure, and responsible deployment in real-world settings.",
+    "My research spans open-source hardware generation, embedded systems, research infrastructure, and EDA tooling.",
     [
       "I am always interested in research collaboration, student mentoring, and open-source academic infrastructure. Contact: ",
       { text: "jephin@dtu.dk", href: "mailto:jephin@dtu.dk" },

@@ -6,6 +6,6 @@ export { projects } from "./projects.js";
 //export { teaching } from "./teaching.js";
 export { education } from "./education.js";
 export { experience } from "./experience.js";
-//export { awards } from "./awards.js";
-//export { services } from "./services.js";
+export { awards } from "./awards.js";
+export { services } from "./services.js";
 export { publicationGroups, sections, siteMeta } from "./site.js";

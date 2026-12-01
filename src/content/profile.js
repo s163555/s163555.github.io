@@ -6,7 +6,8 @@ export const profile = {
   organizationUrl: "https://dtu.dk/",
   location: "Kongens Lyngby, Denmark",
   email: "jephin@dtu.dk",
-  avatar: "images/photo.jpg",
+  //avatar: "images/photo.jpg",
+  avatar: "",
   focus: ["Hardware Generators", "Open Toolchain", "Modular EDA Infrastructure", "Design Flows"],
   highlightNames: ["Jeppe Hinrichs"],
   about: [

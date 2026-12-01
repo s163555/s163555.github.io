@@ -29,14 +29,14 @@ export const education = [
   },
   {
     period: "2018 - 2020",
-    title: "B.Eng., Electrical Engineering",
+    title: "B.Eng. in Electrical Engineering",
     place: "Technical University of Denmark",
     href: "https://dtu.dk/",
     detail: ""
   },
   {
     period: "2013 - 2015",
-    title: "Associate (AP) in Electronics Technology",
+    title: "Associate in Electronics Technology",
     place: "Business Academy Aarhus",
     href: "https://eaaa.dk/",
     detail: ""

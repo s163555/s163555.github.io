@@ -19,7 +19,7 @@ export const sections = [
     id: "publications",
     title: "Publications",
     nav: "Publications",
-    note: "Use * in author strings for equal contribution."
+    note: ""
   },
 //  { id: "teaching", title: "Teaching", nav: "Teaching" },
 //  { id: "talks", title: "Talks", nav: "Talks" },
